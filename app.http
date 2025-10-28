@@ -1,0 +1,38 @@
+POST http://localhost:3000/register
+Content-Type: application/json
+
+
+{
+  "username": "madhu_mickle",
+  "password": "madhu@123",
+  "name": "madhu mickle",
+  "gender": "male"
+}
+###
+
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "username":"JoeBiden",
+  "password":"biden@123"
+}
+###
+
+GET http://localhost:3000/user/tweets/feed
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvZUJpZGVuIiwiaWF0IjoxNzEyODQyNTY0fQ.VxYPxkLIGIJASkFW0_arCHfEaI5yQJRDk-RAn7S44JE
+
+###
+GET http://localhost:3000/user/following
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvZUJpZGVuIiwiaWF0IjoxNzEyODQyNTY0fQ.VxYPxkLIGIJASkFW0_arCHfEaI5yQJRDk-RAn7S44JE
+###
+GET http://localhost:3000/user/followers/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvZUJpZGVuIiwiaWF0IjoxNzEyOTE4NDM1fQ.HeHqsZAMF8Xa0GQV8VYcagLrUDdn_pzCh7km8jli6tU
+
+###
+GET http://localhost:3000/tweets/2
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvZUJpZGVuIiwiaWF0IjoxNzEyOTIzODg3fQ.IuBJbCB0tfDR_P6iqGshvIlP0dJxfv7K4UtjMhuf118
